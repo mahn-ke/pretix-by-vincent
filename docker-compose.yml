@@ -65,7 +65,7 @@ services:
       - backend
 
   cache:
-    image: redis@sha256:57e4255cc971b1c8d6f8a6ca283ac01bc3ecdd914273ef6bfaede87aaecd6541
+    image: redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
     command: ["redis-server", "--appendonly", "yes"]
     restart: unless-stopped
     volumes:
