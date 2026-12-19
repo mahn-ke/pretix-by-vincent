@@ -1,4 +1,4 @@
-FROM pretix/standalone:stable
+FROM pretix/standalone:stable@sha256:675fbcd9949f7b7a03e1e16911b6bd4c5083dfcee4c047cc5a8bd4eb3961dd17
 
 USER root
 
