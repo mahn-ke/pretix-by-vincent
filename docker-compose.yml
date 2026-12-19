@@ -48,7 +48,7 @@ services:
       - backend
 
   database:
-    image: postgres@sha256:eee6c6e1b0894fa4fe0075eb054af9fd1cf39a35321c2d4110626cfe506411fb
+    image: postgres@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
     restart: unless-stopped
     environment:
       POSTGRES_DB: pretix
